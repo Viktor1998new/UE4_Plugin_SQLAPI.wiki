@@ -1,4 +1,4 @@
-# UE4_SQLAPI (4.27) vs 2019
+# UE4_SQLAPI
 
 # Usage example
 
