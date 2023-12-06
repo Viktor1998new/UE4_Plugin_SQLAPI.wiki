@@ -1,7 +1,6 @@
-# UE4_SQLAPI
+# UE4_SQLAPI (4.27) vs 2019
 
 # Usage example
-
 ![](https://raw.githubusercontent.com/Viktor1998new/UE4_SQLAPI/main/Screenshot/Screenshot_1.png)
 
 ![](https://raw.githubusercontent.com/Viktor1998new/UE4_SQLAPI/main/Screenshot/Screenshot_4.png)
@@ -17,7 +16,7 @@
 
 # Installation
 
-copy DLL files from ThirdParty\SQLAPI\lib to the NameProject\Binaries\Win64 <br/>
+copy DLL files from ThirdParty\SQLAPI\dll to the NameProject\Binaries\Win64 <br/>
   -sqlapi.dll <br/>
   -sqlapid.dll <br/>
   -sqlapiu.dll <br/>
